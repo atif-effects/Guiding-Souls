@@ -1,0 +1,715 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#16a34a" />
+  <title>Chemistry Notes | Guiding Soul's</title>
+
+  <script>
+    (function () {
+      var t = localStorage.getItem("gs-theme");
+      if (t) document.documentElement.setAttribute("data-theme", t);
+    })();
+  </script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;600&family=Nunito+Sans:ital,wght@0,400;0,600;0,700;1,600&family=Poppins:wght@500;600;700;800&display=swap" rel="stylesheet" />
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet" />
+  <link rel="manifest" href="manifest.json" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- Preloader -->
+  <div id="preloader" aria-hidden="true">
+    <div class="preload-ring"><i class="bi bi-eyedropper preload-icon"></i></div>
+    <div class="preload-text">CHEMISTRY NOTES</div>
+  </div>
+
+  <!-- Side Get App Tab -->
+  <button type="button" class="side-get-app" id="sideGetAppBtn" aria-label="Install App">
+    <span class="app-dot"></span>
+    <span>Get App</span>
+  </button>
+
+  <!-- Navbar with Dark Mode Toggle -->
+  <nav class="navbar navbar-expand-lg navbar-hw" id="mainNav">
+    <div class="container">
+      <a class="hw-logo" href="index.html">
+        <span class="hw-logo-mark"><i class="bi bi-mortarboard-fill"></i></span>
+        <span>Guiding Soul's<span class="dot">.</span></span>
+      </a>
+
+      <div class="d-flex align-items-center gap-2 order-lg-3">
+        <button type="button" class="theme-toggle-btn" id="themeToggleBtn" aria-label="Toggle Dark or Light Mode" title="Toggle Dark Mode">
+          <i class="bi bi-moon-stars-fill" id="themeIcon"></i>
+        </button>
+        <button class="navbar-toggler border-0 shadow-none" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu" aria-label="Toggle navigation">
+          <i class="bi bi-list fs-2" style="color: var(--clr-text);"></i>
+        </button>
+      </div>
+
+      <div class="collapse navbar-collapse order-lg-2" id="navMenu">
+        <ul class="navbar-nav ms-auto align-items-lg-center nav-hw gap-lg-1 mt-3 mt-lg-0 me-lg-3">
+          <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="physics.html">Physics</a></li>
+          <li class="nav-item"><a class="nav-link active" href="chemistry.html">Chemistry</a></li>
+          <li class="nav-item"><a class="nav-link" href="mathematics.html">Mathematics</a></li>
+          <li class="nav-item"><a class="nav-link" href="english.html">English</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero & Search -->
+  <header class="policy-hero">
+    <div class="container">
+      <div class="breadcrumb-hw">
+        <a href="index.html">Home</a>
+        <i class="bi bi-chevron-right mx-2"></i>
+        <span>Chemistry</span>
+      </div>
+      <span class="eyebrow mb-2"><i class="bi bi-eyedropper"></i> Complete 16-Page Digitized Curriculum</span>
+      <h1 class="section-title h1 mb-1">Chemistry Study Notes</h1>
+      <span class="note-subheading mt-1 mb-3">
+        Fundamentals, Atomic Structure, Chemical Bonding, Acids &amp; Bases, Reaction Types, and 28 Essential Formulas
+      </span>
+      <p class="section-sub mb-4">
+        Every handwritten page organized into 10 clear chapters with <span class="imp">60fps animated diagrams</span>, comparison tables, and an interactive self-test.
+      </p>
+
+      <div class="faq-search">
+        <i class="bi bi-search text-muted"></i>
+        <input type="search" id="noteSearch" placeholder="Search topic, formula, or common name (e.g., Isotopes, Plaster of Paris, Lewis, Sigma)..." />
+        <button type="button" class="clear-btn" id="noteClear" aria-label="Clear search"><i class="bi bi-x"></i></button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Main Two-Column Documentation Layout -->
+  <main class="container pb-5">
+    <div class="policy-layout">
+      <!-- Sticky Left TOC -->
+      <aside class="policy-toc">
+        <h6>Chemistry Chapters</h6>
+        <ul id="policyToc">
+          <li><a href="#chem-1" class="active">01. Fundamentals &amp; Branches</a></li>
+          <li><a href="#chem-2">02. Molecules, Compounds &amp; Mixtures</a></li>
+          <li><a href="#chem-3">03. Atomic Number &amp; Isotopes</a></li>
+          <li><a href="#chem-4">04. Shells &amp; Electronic Config</a></li>
+          <li><a href="#chem-5">05. Ionization &amp; Electron Affinity</a></li>
+          <li><a href="#chem-6">06. Ionic &amp; Covalent Bonding</a></li>
+          <li><a href="#chem-7">07. Coordinate, Polar &amp; &sigma;/&pi; Bonds</a></li>
+          <li><a href="#chem-8">08. Theories of Acids &amp; Bases</a></li>
+          <li><a href="#chem-9">09. Chemical Reactions &amp; Mole</a></li>
+          <li><a href="#chem-10">10. 28 Chemical Formulas Table</a></li>
+          <li><a href="#chem-quiz">11. Concept Self-Test</a></li>
+        </ul>
+      </aside>
+
+      <!-- Right Content Cards -->
+      <div>
+        <!-- CHAPTER 01 -->
+        <article class="note-section-card" id="chem-1" data-keywords="chemistry branches physical organic inorganic biochemistry analytical environmental industrial nuclear element symbol valency atom electron proton neutron">
+          <div class="row g-4 align-items-center">
+            <div class="col-lg-8">
+              <h2><span class="num">01</span> Fundamentals &amp; Branches of Chemistry</h2>
+              <span class="note-subheading">Definition of Chemistry, Eight Core Branches, Elements, Symbols, Valency, and Subatomic Particles</span>
+              <p>
+                <strong>Chemistry:</strong> The branch of science in which we study the <span class="imp">composition, structure, shape</span>, and <span class="imp">physical &amp; chemical properties</span> of matter and the changes it undergoes.
+              </p>
+
+              <p class="fw-bold mb-1">Eight Main Branches of Chemistry:</p>
+              <div class="row g-2 mb-3">
+                <div class="col-6 col-md-3"><span class="badge bg-success-subtle text-success-emphasis w-100 py-2">1. Physical Chemistry</span></div>
+                <div class="col-6 col-md-3"><span class="badge bg-success-subtle text-success-emphasis w-100 py-2">2. Organic Chemistry</span></div>
+                <div class="col-6 col-md-3"><span class="badge bg-success-subtle text-success-emphasis w-100 py-2">3. Inorganic Chemistry</span></div>
+                <div class="col-6 col-md-3"><span class="badge bg-success-subtle text-success-emphasis w-100 py-2">4. Biochemistry</span></div>
+                <div class="col-6 col-md-3"><span class="badge bg-warning-subtle text-warning-emphasis w-100 py-2">5. Analytical Chemistry</span></div>
+                <div class="col-6 col-md-3"><span class="badge bg-warning-subtle text-warning-emphasis w-100 py-2">6. Environmental</span></div>
+                <div class="col-6 col-md-3"><span class="badge bg-warning-subtle text-warning-emphasis w-100 py-2">7. Industrial Chemistry</span></div>
+                <div class="col-6 col-md-3"><span class="badge bg-warning-subtle text-warning-emphasis w-100 py-2">8. Nuclear Chemistry</span></div>
+              </div>
+
+              <ul>
+                <li><strong>Element:</strong> A pure substance that exists independently in nature in its simplest state and cannot be broken down further by chemical means. <em>Examples:</em> <span class="imp">Hydrogen (H)</span>, <span class="imp">Carbon (C)</span>.</li>
+                <li><strong>Symbol:</strong> A short abbreviation used to represent an element (e.g., Hydrogen &rarr; <strong>H</strong>, Carbon &rarr; <strong>C</strong>).</li>
+                <li><strong>Valency:</strong> The <span class="imp amber">combining capacity</span> of an atom of an element. <em>Examples:</em> <strong>H = 1</strong>, <strong>He = 0</strong>, <strong>Li = 1</strong>, <strong>O = 2</strong>.</li>
+                <li><strong>Atom:</strong> The simplest and smallest particle of matter that takes part in a chemical reaction. It consists of three fundamental subatomic particles:
+                  <strong>(i) Electron (<span class="imp">e&minus;</span>)</strong>,
+                  <strong>(ii) Proton (<span class="imp">p+</span>)</strong>, and
+                  <strong>(iii) Neutron (<span class="imp">n&deg;</span>)</strong>.
+                </li>
+              </ul>
+            </div>
+
+            <div class="col-lg-4">
+              <div class="diagram-box">
+                <svg width="230" height="175" viewBox="0 0 240 180" aria-label="60fps rotating Bohr atom model">
+                  <circle cx="120" cy="90" r="18" fill="#16a34a" class="loop-pulse" />
+                  <text x="120" y="94" text-anchor="middle" fill="#fff" font-size="10" font-weight="700">p+ n&deg;</text>
+                  <g class="loop-spin-slow">
+                    <ellipse cx="120" cy="90" rx="88" ry="30" fill="none" stroke="#16a34a" stroke-width="2" />
+                    <circle cx="208" cy="90" r="6" fill="#f59e0b" />
+                    <circle cx="32" cy="90" r="6" fill="#f59e0b" />
+                  </g>
+                  <g class="loop-spin-rev">
+                    <ellipse cx="120" cy="90" rx="30" ry="74" fill="none" stroke="#0ea5e9" stroke-width="2" />
+                    <circle cx="120" cy="16" r="6" fill="#0ea5e9" />
+                    <circle cx="120" cy="164" r="6" fill="#0ea5e9" />
+                  </g>
+                </svg>
+                <div class="diagram-caption">60fps Atomic Nucleus &amp; Orbiting Electrons (e&minus;)</div>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- CHAPTER 02 -->
+        <article class="note-section-card" id="chem-2" data-keywords="molecule monoatomic diatomic triatomic polyatomic compound mixture chemical empirical molecular formula glucose benzene">
+          <div class="row g-4 align-items-center">
+            <div class="col-lg-8">
+              <h2><span class="num">02</span> Molecules, Compounds, Mixtures &amp; Formulas</h2>
+              <span class="note-subheading">Classification of Molecules, Compound vs. Mixture Properties, and Empirical vs. Molecular Formulas</span>
+              <p>
+                <strong>Molecule:</strong> The smallest particle of a pure substance (element or compound) that can <span class="imp">exist independently in nature</span> (e.g., H<sub>2</sub>O, H<sub>2</sub>, O<sub>2</sub>).
+              </p>
+              <ul>
+                <li><strong>Monoatomic Molecule:</strong> Contains <span class="imp">only one atom</span> (e.g., Helium <strong>He</strong>, Neon <strong>Ne</strong>, or isolated atomic Carbon <strong>C</strong>).</li>
+                <li><strong>Diatomic Molecule:</strong> Contains <span class="imp">two atoms</span> (e.g., Hydrogen <strong>H<sub>2</sub></strong>, Oxygen <strong>O<sub>2</sub></strong>, Hydrochloric acid <strong>HCl</strong>).</li>
+                <li><strong>Triatomic Molecule:</strong> Contains <span class="imp">three atoms</span> (e.g., Water <strong>H<sub>2</sub>O</strong>, Ozone <strong>O<sub>3</sub></strong>, Carbon dioxide <strong>CO<sub>2</sub></strong>).</li>
+                <li><strong>Polyatomic Molecule:</strong> Contains <span class="imp">more than three (many) atoms</span> (e.g., Methane <strong>CH<sub>4</sub></strong>, Ammonia <strong>NH<sub>3</sub></strong>, Glucose <strong>C<sub>6</sub>H<sub>12</sub>O<sub>6</sub></strong>).</li>
+              </ul>
+
+              <div class="table-responsive my-3">
+                <table class="table table-bordered table-hw align-middle mb-0">
+                  <thead>
+                    <tr>
+                      <th>Feature</th>
+                      <th>Compound (e.g., H<sub>2</sub>O, NaCl, CO<sub>2</sub>)</th>
+                      <th>Mixture (e.g., Tea, Cold Drink, Sand in Water)</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    <tr>
+                      <td><strong>Formation</strong></td>
+                      <td>Formed by <span class="imp">chemical combination</span> of two or more elements</td>
+                      <td>Formed when substances combine <span class="imp amber">physically</span> (no new substance)</td>
+                    </tr>
+                    <tr>
+                      <td><strong>Mass Ratio</strong></td>
+                      <td>Elements combine in a <strong>fixed ratio by mass</strong></td>
+                      <td>Components are mixed in <strong>any arbitrary ratio</strong></td>
+                    </tr>
+                    <tr>
+                      <td><strong>Properties</strong></td>
+                      <td>Properties are completely different from constituent elements</td>
+                      <td>Components retain their own original properties</td>
+                    </tr>
+                    <tr>
+                      <td><strong>Melting / Boiling Point</strong></td>
+                      <td>Has sharp, fixed melting and boiling points</td>
+                      <td>Does <strong>not</strong> have fixed melting or boiling points</td>
+                    </tr>
+                    <tr>
+                      <td><strong>Separation</strong></td>
+                      <td>Separated only by <strong>chemical methods</strong></td>
+                      <td>Separated easily by <strong>physical methods</strong></td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+
+              <div class="policy-callout mb-0">
+                <span class="callout-title">Chemical, Empirical &amp; Molecular Formulas</span>
+                Chemical Formula: Symbolic representation of elements &amp; atom counts (e.g., Water = H₂O, Ammonia = NH₃)<br/>
+                Empirical Formula: Simplest whole-number ratio of atoms in a compound (e.g., Glucose empirical = CH₂O)<br/>
+                Molecular Formula: Actual number of atoms of each element in a molecule:<br/>
+                &bull; Glucose = C₆H₁₂O₆ &nbsp;&nbsp;|&nbsp;&nbsp; &bull; Benzene = C₆H₆ &nbsp;&nbsp;|&nbsp;&nbsp; &bull; Water = H₂O
+              </div>
+            </div>
+
+            <div class="col-lg-4">
+              <div class="diagram-box">
+                <svg width="230" height="175" viewBox="0 0 240 180" aria-label="Water molecule bent geometry">
+                  <g class="loop-float">
+                    <line x1="120" y1="68" x2="68" y2="122" stroke="#16a34a" stroke-width="5" stroke-linecap="round" />
+                    <line x1="120" y1="68" x2="172" y2="122" stroke="#16a34a" stroke-width="5" stroke-linecap="round" />
+                    <circle cx="120" cy="68" r="22" fill="#ef4444" />
+                    <text x="120" y="73" text-anchor="middle" fill="#fff" font-size="13" font-weight="700">O</text>
+                    <circle cx="68" cy="122" r="14" fill="#0ea5e9" />
+                    <text x="68" y="126" text-anchor="middle" fill="#fff" font-size="11" font-weight="700">H</text>
+                    <circle cx="172" cy="122" r="14" fill="#0ea5e9" />
+                    <text x="172" y="126" text-anchor="middle" fill="#fff" font-size="11" font-weight="700">H</text>
+                  </g>
+                  <text x="120" y="162" text-anchor="middle" fill="#64748b" font-size="11" font-weight="600">Triatomic H₂O (104.5&deg;)</text>
+                </svg>
+                <div class="diagram-caption">60fps Levitating Triatomic Water Molecule</div>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- CHAPTER 03 -->
+        <article class="note-section-card" id="chem-3" data-keywords="atomic number mass number isotopes protium deuterium tritium hydrogen protons neutrons">
+          <div class="row g-4 align-items-center">
+            <div class="col-lg-8">
+              <h2><span class="num">03</span> Atomic Number, Mass Number &amp; Isotopes</h2>
+              <span class="note-subheading">Nuclear Definitions (Z and A) and the Three Isotopes of Hydrogen</span>
+              <ul>
+                <li><strong>Atomic Number (<span class="imp">Z</span>):</strong> The number of <strong>protons</strong> (or electrons in a neutral atom) present in an atom. Every element has a unique atomic number that identifies the element (e.g., Carbon has <strong>Z = 6</strong>).</li>
+                <li><strong>Mass Number (<span class="imp">A</span>):</strong> The total number of <strong>protons and neutrons</strong> present in the nucleus of an atom. Electrons are excluded due to negligible mass, so <span class="imp amber">A is always a whole number</span> (e.g., Carbon-12 has <strong>A = 12</strong>).</li>
+                <li><strong>Isotopes:</strong> Atoms of the same element having the <span class="imp">same atomic number (Z)</span> but <span class="imp amber">different mass numbers (A)</span> due to different numbers of neutrons.</li>
+              </ul>
+
+              <div class="policy-callout">
+                <span class="callout-title">Mass Number &amp; Hydrogen Isotopes</span>
+                Formula: &nbsp; A = P + N &nbsp; (Mass Number = Protons + Neutrons)<br/>
+                1. Protium (¹₁H): &nbsp; p = 1 , &nbsp; e = 1 , &nbsp; n = 0<br/>
+                2. Deuterium (²₁H): &nbsp; p = 1 , &nbsp; e = 1 , &nbsp; n = 1<br/>
+                3. Tritium (³₁H): &nbsp; p = 1 , &nbsp; e = 1 , &nbsp; n = 2
+              </div>
+            </div>
+
+            <div class="col-lg-4">
+              <div class="diagram-box">
+                <svg width="240" height="175" viewBox="0 0 250 180" aria-label="Three isotopes of hydrogen">
+                  <!-- Protium -->
+                  <circle cx="46" cy="80" r="28" fill="none" stroke="#16a34a" stroke-width="1.8" stroke-dasharray="4 3" class="loop-spin-slow" />
+                  <circle cx="46" cy="80" r="9" fill="#ef4444" />
+                  <text x="46" y="130" text-anchor="middle" fill="#16a34a" font-size="11" font-weight="700">Protium ¹H</text>
+                  <text x="46" y="145" text-anchor="middle" fill="#64748b" font-size="10">n = 0</text>
+                  <!-- Deuterium -->
+                  <circle cx="125" cy="80" r="28" fill="none" stroke="#0ea5e9" stroke-width="1.8" stroke-dasharray="4 3" class="loop-spin-rev" />
+                  <circle cx="121" cy="80" r="8" fill="#ef4444" />
+                  <circle cx="131" cy="80" r="8" fill="#64748b" />
+                  <text x="125" y="130" text-anchor="middle" fill="#0ea5e9" font-size="11" font-weight="700">Deuterium ²H</text>
+                  <text x="125" y="145" text-anchor="middle" fill="#64748b" font-size="10">n = 1</text>
+                  <!-- Tritium -->
+                  <circle cx="204" cy="80" r="28" fill="none" stroke="#f59e0b" stroke-width="1.8" stroke-dasharray="4 3" class="loop-spin-slow" />
+                  <circle cx="204" cy="74" r="7" fill="#ef4444" />
+                  <circle cx="198" cy="85" r="7" fill="#64748b" />
+                  <circle cx="210" cy="85" r="7" fill="#64748b" />
+                  <text x="204" y="130" text-anchor="middle" fill="#d97706" font-size="11" font-weight="700">Tritium ³H</text>
+                  <text x="204" y="145" text-anchor="middle" fill="#64748b" font-size="10">n = 2</text>
+                </svg>
+                <div class="diagram-caption">Three Isotopes of Hydrogen (Same Z=1, Different N)</div>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- CHAPTER 04 -->
+        <article class="note-section-card" id="chem-4" data-keywords="electronic configuration shells subshells s orbital p orbital d f aufbau oxygen sodium magnesium sulfur chlorine potassium calcium iron uranium">
+          <div class="row g-4 align-items-center">
+            <div class="col-lg-8">
+              <h2><span class="num">04</span> Shells, Subshells &amp; Electronic Configuration</h2>
+              <span class="note-subheading">Energy Levels (K, L, M, N), Orbital Shapes (s &amp; p), and Solved Configurations of 9 Elements</span>
+              <p>
+                <strong>Electronic Configuration:</strong> The systematic arrangement of electrons in different energy shells and subshells around the nucleus of an atom.
+              </p>
+
+              <div class="table-responsive my-3">
+                <table class="table table-bordered table-hw align-middle text-center mb-0">
+                  <thead>
+                    <tr>
+                      <th>Shell Name</th>
+                      <th>Level (n)</th>
+                      <th>Available Subshells</th>
+                      <th>Max Electrons (2n&sup2;)</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    <tr><td><strong>K-Shell</strong></td><td>n = 1</td><td>s</td><td><span class="imp">2 electrons</span></td></tr>
+                    <tr><td><strong>L-Shell</strong></td><td>n = 2</td><td>s, p</td><td><span class="imp">8 electrons</span></td></tr>
+                    <tr><td><strong>M-Shell</strong></td><td>n = 3</td><td>s, p, d</td><td><span class="imp">18 electrons</span></td></tr>
+                    <tr><td><strong>N-Shell</strong></td><td>n = 4</td><td>s, p, d, f</td><td><span class="imp">32 electrons</span></td></tr>
+                  </tbody>
+                </table>
+              </div>
+
+              <ul>
+                <li><strong>s-Orbital (Max 2 e&minus;):</strong> Has a <span class="imp">spherical shape</span>, is present in every energy level (n &ge; 1), and has <span class="imp">only 1 orientation</span>.</li>
+                <li><strong>p-Orbital (Max 6 e&minus;):</strong> Has a <span class="imp amber">dumbbell shape</span>, starts from the 2nd energy level (n &ge; 2), and has <span class="imp amber">3 orientations (p<sub>x</sub>, p<sub>y</sub>, p<sub>z</sub>)</span>.</li>
+                <li><strong>d-Orbital (Max 10 e&minus;) &amp; f-Orbital (Max 14 e&minus;):</strong> Start from n = 3 (5 orientations) and n = 4 (7 orientations) respectively.</li>
+              </ul>
+
+              <div class="policy-callout mb-0">
+                <span class="callout-title">Aufbau Filling Sequence &amp; Solved Configurations</span>
+                Order: 1s &rarr; 2s, 2p &rarr; 3s, 3p &rarr; 4s, 3d, 4p &rarr; 5s, 4d, 5p &rarr; 6s, 4f, 5d, 6p &rarr; 7s, 5f, 6d<br/>
+                &bull; Oxygen (O₈): 1s², 2s², 2p⁴<br/>
+                &bull; Sodium (Na₁₁): 1s², 2s², 2p⁶, 3s¹<br/>
+                &bull; Magnesium (Mg₁₂): 1s², 2s², 2p⁶, 3s²<br/>
+                &bull; Sulfur (S₁₆): 1s², 2s², 2p⁶, 3s², 3p⁴<br/>
+                &bull; Chlorine (Cl₁₇): 1s², 2s², 2p⁶, 3s², 3p⁵<br/>
+                &bull; Potassium (K₁₉): 1s², 2s², 2p⁶, 3s², 3p⁶, 4s¹<br/>
+                &bull; Calcium (Ca₂₀): 1s², 2s², 2p⁶, 3s², 3p⁶, 4s²<br/>
+                &bull; Iron (Fe₂₆): 1s², 2s², 2p⁶, 3s², 3p⁶, 4s², 3d⁶<br/>
+                &bull; Uranium (U₉₂): 1s², 2s², 2p⁶, 3s², 3p⁶, 4s², 3d¹⁰, 4p⁶, 5s², 4d¹⁰, 5p⁶, 6s², 4f¹⁴, 5d¹⁰, 6p⁶, 7s², 5f³, 6d¹
+              </div>
+            </div>
+
+            <div class="col-lg-4">
+              <div class="diagram-box">
+                <svg width="235" height="185" viewBox="0 0 240 190" aria-label="s and p orbital shapes">
+                  <!-- s-orbital -->
+                  <circle cx="62" cy="85" r="34" fill="rgba(22, 163, 74, 0.2)" stroke="#16a34a" stroke-width="2.5" class="loop-pulse" />
+                  <text x="62" y="89" text-anchor="middle" fill="#16a34a" font-size="12" font-weight="700">s (2e&minus;)</text>
+                  <text x="62" y="140" text-anchor="middle" fill="#64748b" font-size="11">Spherical</text>
+                  <!-- p-orbital -->
+                  <g class="loop-float">
+                    <ellipse cx="176" cy="58" rx="16" ry="27" fill="rgba(245, 158, 11, 0.24)" stroke="#f59e0b" stroke-width="2.2" />
+                    <ellipse cx="176" cy="112" rx="16" ry="27" fill="rgba(14, 165, 233, 0.24)" stroke="#0ea5e9" stroke-width="2.2" />
+                    <circle cx="176" cy="85" r="4" fill="#ef4444" />
+                  </g>
+                  <text x="176" y="155" text-anchor="middle" fill="#64748b" font-size="11">p Dumbbell (6e&minus;)</text>
+                </svg>
+                <div class="diagram-caption">Spherical s-Orbital &amp; Dumbbell p-Orbital</div>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- CHAPTER 05 -->
+        <article class="note-section-card" id="chem-5" data-keywords="ionization energy electron affinity gaseous atom endothermic exothermic sodium chlorine">
+          <h2><span class="num">05</span> Ionization Energy &amp; Electron Affinity</h2>
+          <span class="note-subheading">Energy Changes During Cation Formation and Anion Formation in the Gaseous State</span>
+          <ul>
+            <li><strong>Ionization Energy (IE):</strong> The minimum amount of energy required to <span class="imp">remove a valence electron</span> from an isolated atom in its gaseous state. It is always an <span class="imp amber">endothermic process (+&Delta;H)</span>.</li>
+            <li><strong>Electron Affinity (EA):</strong> The amount of energy released (or absorbed) when an isolated atom in its gaseous state <span class="imp">accepts an electron</span> to form a negative ion.</li>
+          </ul>
+          <div class="policy-callout mb-0">
+            <span class="callout-title">Key Thermochemical Equations</span>
+            Ionization of Sodium: &nbsp; Na(g) [2,8,1] &rarr; Na⁺(g) [2,8] + e⁻ &nbsp;&nbsp;|&nbsp;&nbsp; IE = +496 kJ/mol<br/>
+            1st Electron Affinity of Cl: &nbsp; Cl(g) + e⁻ &rarr; Cl⁻(g) &nbsp;&nbsp;|&nbsp;&nbsp; EA₁ = &minus;349 kJ/mol (Exothermic)<br/>
+            2nd Electron Affinity of Cl: &nbsp; Cl⁻(g) + e⁻ &rarr; Cl²⁻(g) &nbsp;&nbsp;|&nbsp;&nbsp; EA₂ = +79 kJ/mol (Endothermic repulsion)
+          </div>
+        </article>
+
+        <!-- CHAPTER 06 -->
+        <article class="note-section-card" id="chem-6" data-keywords="chemical bonding octet rule duplet rule ionic bond sodium chloride lattice energy covalent single double triple">
+          <div class="row g-4 align-items-center">
+            <div class="col-lg-8">
+              <h2><span class="num">06</span> Chemical Bonding: Octet Rule, Ionic &amp; Covalent Bonds</h2>
+              <span class="note-subheading">Why Atoms Bond, NaCl Lattice Formation, and Single, Double &amp; Triple Covalent Bonds</span>
+              <p>
+                <strong>Chemical Bonding:</strong> The force of attraction that holds two or more atoms together. Atoms form bonds to attain <span class="imp">2 electrons (Duplet Rule)</span> or <span class="imp">8 electrons (Octet Rule)</span> in their valence shell for stability (e.g., Hydrogen needs 1 e&minus; for duplet; Oxygen needs 2 e&minus; and Nitrogen needs 3 e&minus; for octet).
+              </p>
+
+              <ul>
+                <li><strong>1. Ionic Bond (Electrovalent Bond):</strong> Formed by the <span class="imp">complete transfer</span> of one or more electrons from one atom to another.
+                  <br/><em>Formation of NaCl:</em> Na (2,8,1) loses 1 e&minus; (+496 kJ/mol), Cl (2,8,7) gains 1 e&minus; (&minus;349 kJ/mol), and Na<sup>+</sup> + Cl<sup>&minus;</sup> combine via electrostatic attraction, releasing <span class="imp amber">lattice energy (&Delta;H = &minus;787 kJ/mol)</span>.
+                </li>
+                <li><strong>2. Covalent Bond:</strong> Formed by the <span class="imp">mutual sharing of electron pairs</span> between two atoms:
+                  <ul>
+                    <li><strong>Single Covalent Bond (&minus;):</strong> Sharing of <strong>1 electron pair</strong> (e.g., H<sub>2</sub>: H&minus;H, HCl: H&minus;Cl, HI: H&minus;I, CH<sub>4</sub>, H<sub>2</sub>O).</li>
+                    <li><strong>Double Covalent Bond (=):</strong> Sharing of <strong>2 electron pairs</strong> (e.g., O<sub>2</sub>: O=O, CO<sub>2</sub>: O=C=O, Ethene C<sub>2</sub>H<sub>4</sub>: H<sub>2</sub>C=CH<sub>2</sub>).</li>
+                    <li><strong>Triple Covalent Bond (&equiv;):</strong> Sharing of <strong>3 electron pairs</strong> (e.g., Nitrogen N<sub>2</sub>: N&equiv;N).</li>
+                  </ul>
+                </li>
+              </ul>
+            </div>
+
+            <div class="col-lg-4">
+              <div class="diagram-box">
+                <svg width="240" height="175" viewBox="0 0 250 180" aria-label="Ionic electron transfer from Na to Cl">
+                  <circle cx="62" cy="90" r="32" fill="none" stroke="#16a34a" stroke-width="2" />
+                  <text x="62" y="95" text-anchor="middle" fill="#16a34a" font-size="14" font-weight="800">Na⁺</text>
+                  <circle cx="188" cy="90" r="36" fill="none" stroke="#f59e0b" stroke-width="2" />
+                  <text x="188" y="95" text-anchor="middle" fill="#d97706" font-size="14" font-weight="800">Cl⁻</text>
+                  <path d="M 88 72 Q 125 40 160 72" fill="none" stroke="#0ea5e9" stroke-width="2" stroke-dasharray="4 3" />
+                  <circle cx="66" cy="72" r="6" fill="#0ea5e9" class="svg-electron-hop" />
+                  <text x="125" y="152" text-anchor="middle" fill="#64748b" font-size="11" font-weight="600">1e&minus; Transfer &rarr; NaCl Crystal</text>
+                </svg>
+                <div class="diagram-caption">60fps Valence Electron Transfer (Na &rarr; Cl)</div>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- CHAPTER 07 -->
+        <article class="note-section-card" id="chem-7" data-keywords="coordinate covalent bond hydronium ammonium polar non polar bond pair lone pair sigma bond pi bond comparison">
+          <div class="row g-4 align-items-center">
+            <div class="col-lg-8">
+              <h2><span class="num">07</span> Coordinate Bond &amp; Bond Comparisons</h2>
+              <span class="note-subheading">Dative Bonding (H₃O⁺, NH₄⁺), Polar vs. Non-Polar, Bond Pair vs. Lone Pair, and Sigma (&sigma;) vs. Pi (&pi;) Bonds</span>
+              <p>
+                <strong>Coordinate Covalent Bond:</strong> A type of covalent bond in which <span class="imp">both shared electrons are provided by only one atom</span> (donor) to an electron-deficient acceptor.
+                <br/><em>Examples:</em> <strong>(i) Hydronium Ion (H<sub>3</sub>O<sup>+</sup>)</strong>: H<sub>2</sub>O + H<sup>+</sup> &rarr; H<sub>3</sub>O<sup>+</sup> &nbsp;|&nbsp; <strong>(ii) Ammonium Ion (NH<sub>4</sub><sup>+</sup>)</strong>: NH<sub>3</sub> + H<sup>+</sup> &rarr; NH<sub>4</sub><sup>+</sup>.
+              </p>
+
+              <!-- Table 1: Polar vs Non-Polar -->
+              <p class="fw-bold mb-1 mt-3">1. Polar vs. Non-Polar Covalent Bond</p>
+              <div class="table-responsive mb-3">
+                <table class="table table-bordered table-hw align-middle mb-0">
+                  <thead>
+                    <tr><th>Property</th><th>Polar Covalent Bond</th><th>Non-Polar Covalent Bond</th></tr>
+                  </thead>
+                  <tbody>
+                    <tr><td><strong>Electron Sharing</strong></td><td><span class="imp">Unequal sharing</span> of electron pairs</td><td><span class="imp amber">Equal sharing</span> of electron pairs</td></tr>
+                    <tr><td><strong>Electronegativity</strong></td><td>Atoms have different electronegativities</td><td>Atoms have same or nearly same electronegativity</td></tr>
+                    <tr><td><strong>Partial Charges</strong></td><td>Partial &delta;+ and &delta;&minus; charges develop</td><td>No partial charges develop</td></tr>
+                    <tr><td><strong>Pair Attraction</strong></td><td>Attracted strongly toward one atom</td><td>Attracted equally by both atoms</td></tr>
+                    <tr><td><strong>Bond Dipole</strong></td><td>Produces a permanent bond dipole</td><td>Does not produce a bond dipole</td></tr>
+                    <tr><td><strong>Atoms Involved</strong></td><td>Formed between atoms of different elements</td><td>Usually formed between atoms of the same element</td></tr>
+                    <tr><td><strong>Examples</strong></td><td>H<sub>2</sub>O, HCl, CO<sub>2</sub> (polar bonds)</td><td>H<sub>2</sub>, O<sub>2</sub>, N<sub>2</sub>, Cl<sub>2</sub></td></tr>
+                  </tbody>
+                </table>
+              </div>
+
+              <!-- Table 2 & 3: Bond Pair vs Lone Pair + Sigma vs Pi -->
+              <div class="row g-3">
+                <div class="col-md-6">
+                  <p class="fw-bold mb-1">2. Bond Pair vs. Lone Pair</p>
+                  <table class="table table-bordered table-hw align-middle mb-0">
+                    <thead><tr><th>Bond Pair</th><th>Lone Pair</th></tr></thead>
+                    <tbody>
+                      <tr><td>Shared between two atoms to form a covalent bond.</td><td>Not shared with another atom during bond formation.</td></tr>
+                      <tr><td>H<sub>2</sub>O has <strong>2 bond pairs</strong>; NH<sub>3</sub> has <strong>3 bond pairs</strong>.</td><td>H<sub>2</sub>O has <strong>2 lone pairs</strong>; NH<sub>3</sub> has <strong>1 lone pair</strong>.</td></tr>
+                    </tbody>
+                  </table>
+                </div>
+                <div class="col-md-6">
+                  <p class="fw-bold mb-1">3. Sigma (&sigma;) vs. Pi (&pi;) Bond</p>
+                  <table class="table table-bordered table-hw align-middle mb-0">
+                    <thead><tr><th>Sigma (&sigma;) Bond</th><th>Pi (&pi;) Bond</th></tr></thead>
+                    <tbody>
+                      <tr><td><strong>Head-to-head</strong> orbital overlap; stronger than &pi;-bond.</td><td><strong>Sideways (lateral)</strong> p-orbital overlap; weaker than &sigma;-bond.</td></tr>
+                      <tr><td>Allows <strong>free rotation</strong>; electron density along bond axis.</td><td><strong>Restricts rotation</strong>; density above &amp; below bond axis.</td></tr>
+                    </tbody>
+                  </table>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-lg-4">
+              <div class="diagram-box">
+                <svg width="235" height="185" viewBox="0 0 240 190" aria-label="Sigma and Pi bond orbital overlap">
+                  <!-- Sigma head-on -->
+                  <g class="loop-pulse">
+                    <ellipse cx="86" cy="52" rx="34" ry="15" fill="rgba(22, 163, 74, 0.25)" stroke="#16a34a" stroke-width="2" />
+                    <ellipse cx="154" cy="52" rx="34" ry="15" fill="rgba(14, 165, 233, 0.25)" stroke="#0ea5e9" stroke-width="2" />
+                  </g>
+                  <text x="120" y="84" text-anchor="middle" fill="#16a34a" font-size="11" font-weight="700">&sigma;-Bond (Head-to-Head)</text>
+                  <!-- Pi sideways -->
+                  <g class="loop-float">
+                    <ellipse cx="88" cy="134" rx="14" ry="26" fill="rgba(245, 158, 11, 0.25)" stroke="#f59e0b" stroke-width="2" />
+                    <ellipse cx="152" cy="134" rx="14" ry="26" fill="rgba(245, 158, 11, 0.25)" stroke="#f59e0b" stroke-width="2" />
+                    <line x1="88" y1="112" x2="152" y2="112" stroke="#f59e0b" stroke-width="2" class="svg-dash-flow" />
+                    <line x1="88" y1="156" x2="152" y2="156" stroke="#f59e0b" stroke-width="2" class="svg-dash-flow" />
+                  </g>
+                  <text x="120" y="178" text-anchor="middle" fill="#d97706" font-size="11" font-weight="700">&pi;-Bond (Sideways Overlap)</text>
+                </svg>
+                <div class="diagram-caption">Head-on &sigma; Overlap vs. Lateral &pi; Overlap</div>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- CHAPTER 08 -->
+        <article class="note-section-card" id="chem-8" data-keywords="acids and bases arrhenius bronsted lowry lewis concept conjugate acid base adduct bf3 nh3">
+          <h2><span class="num">08</span> Theories of Acids &amp; Bases</h2>
+          <span class="note-subheading">Arrhenius Ionization, Br&oslash;nsted-Lowry Proton Transfer, and Lewis Electron-Pair Concepts</span>
+
+          <div class="row g-3 mt-1">
+            <div class="col-md-4">
+              <div class="p-3 rounded-4 border h-100" style="background: var(--clr-surface-soft);">
+                <h3 class="h6 fw-bold text-success">1. Arrhenius Concept</h3>
+                <p class="small mb-2"><strong>Acid:</strong> Produces <span class="imp">H<sup>+</sup> ions</span> in aqueous solution (e.g., HCl, H<sub>2</sub>SO<sub>4</sub>, CH<sub>3</sub>COOH).</p>
+                <p class="small mb-0"><strong>Base:</strong> Produces <span class="imp amber">OH<sup>&minus;</sup> ions</span> in aqueous solution (e.g., NaOH, KOH).</p>
+              </div>
+            </div>
+            <div class="col-md-4">
+              <div class="p-3 rounded-4 border h-100" style="background: var(--clr-surface-soft);">
+                <h3 class="h6 fw-bold text-info">2. Br&oslash;nsted-Lowry Concept</h3>
+                <p class="small mb-2"><strong>Acid:</strong> Substance that <span class="imp">donates a proton (H<sup>+</sup>)</span> to another substance.</p>
+                <p class="small mb-0"><strong>Base:</strong> Substance that <span class="imp amber">accepts a proton (H<sup>+</sup>)</span> from another substance.</p>
+              </div>
+            </div>
+            <div class="col-md-4">
+              <div class="p-3 rounded-4 border h-100" style="background: var(--clr-surface-soft);">
+                <h3 class="h6 fw-bold text-warning">3. Lewis Concept</h3>
+                <p class="small mb-2"><strong>Acid:</strong> Species that <span class="imp">accepts an electron pair</span> (e.g., BF<sub>3</sub>, H<sup>+</sup>).</p>
+                <p class="small mb-0"><strong>Base:</strong> Species that <span class="imp amber">donates an electron pair</span> (e.g., :NH<sub>3</sub>).</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="policy-callout mb-0">
+            <span class="callout-title">Concept Equations &amp; Adduct Formation</span>
+            Arrhenius: &nbsp; HCl &rightleftharpoons; H⁺ + Cl⁻ &nbsp;&nbsp;|&nbsp;&nbsp; NaOH &rightleftharpoons; Na⁺ + OH⁻<br/>
+            Br&oslash;nsted-Lowry: &nbsp; HCl (Acid) + H₂O (Base) &rightleftharpoons; H₃O⁺ (Conjugate Acid) + Cl⁻ (Conjugate Base)<br/>
+            Lewis Adduct: &nbsp; BF₃ (Lewis Acid) + :NH₃ (Lewis Base) &rarr; [F₃B &larr; NH₃] (Coordinate Adduct)
+          </div>
+        </article>
+
+        <!-- CHAPTER 09 -->
+        <article class="note-section-card" id="chem-9" data-keywords="chemical reaction combination decomposition single displacement double displacement combustion neutralization mole avogadro number 6.022">
+          <h2><span class="num">09</span> Chemical Reactions &amp; The Mole Concept</h2>
+          <span class="note-subheading">Six Types of Chemical Reactions, Mole Definition, and Avogadro's Constant (N<sub>A</sub>)</span>
+          <p>
+            <strong>Chemical Reaction:</strong> A process in which two or more substances combine or rearrange to form new substances with completely different properties (e.g., <strong>2H<sub>2</sub> + O<sub>2</sub> &rarr; 2H<sub>2</sub>O</strong>).
+          </p>
+
+          <div class="table-responsive my-3">
+            <table class="table table-bordered table-hw align-middle mb-0">
+              <thead>
+                <tr><th>Reaction Type</th><th>Core Definition</th><th>Balanced Examples</th></tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td><strong>1. Combination</strong></td>
+                  <td>Two or more substances react to form a <span class="imp">single new substance</span>.</td>
+                  <td><code>2H₂ + O₂ &rarr; 2H₂O</code><br/><code>H₂ + Cl₂ &rarr; 2HCl</code></td>
+                </tr>
+                <tr>
+                  <td><strong>2. Decomposition</strong></td>
+                  <td>A single compound <span class="imp amber">breaks into two or more</span> simpler substances.</td>
+                  <td><code>CaCO₃ &xrightarrow;&Delta; CaO + CO₂</code><br/><code>2KClO₃ &xrightarrow;&Delta; 2KCl + 3O₂</code></td>
+                </tr>
+                <tr>
+                  <td><strong>3. Single Displacement</strong></td>
+                  <td>A more reactive element replaces a less reactive element in a compound.</td>
+                  <td><code>Zn + CuSO₄ &rarr; ZnSO₄ + Cu</code><br/><code>Fe + CuSO₄ &rarr; FeSO₄ + Cu</code></td>
+                </tr>
+                <tr>
+                  <td><strong>4. Double Displacement</strong></td>
+                  <td>Two compounds exchange ions to form two new compounds.</td>
+                  <td><code>NaCl + AgNO₃ &rarr; AgCl + NaNO₃</code><br/><code>HCl + NaOH &rarr; NaCl + H₂O</code></td>
+                </tr>
+                <tr>
+                  <td><strong>5. Combustion</strong></td>
+                  <td>A substance reacts with <span class="imp">oxygen (O<sub>2</sub>)</span> producing heat and light.</td>
+                  <td><code>C + O₂ &rarr; CO₂</code><br/><code>CH₄ + 2O₂ &rarr; CO₂ + 2H₂O</code></td>
+                </tr>
+                <tr>
+                  <td><strong>6. Neutralization</strong></td>
+                  <td>An acid reacts with a base to form <span class="imp">salt and water</span>.</td>
+                  <td><code>HCl + NaOH &rarr; NaCl + H₂O</code><br/><code>HCl + KOH &rarr; KCl + H₂O</code></td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <div class="policy-callout warn mb-0">
+            <span class="callout-title">Mole &amp; Avogadro's Number (N<sub>A</sub>)</span>
+            <strong>Mole:</strong> The amount of substance containing <strong>6.022 &times; 10<sup>23</sup></strong> elementary particles (e.g., 12 g of Carbon = 6.022 &times; 10<sup>23</sup> C-atoms; 18 g of Water = 6.022 &times; 10<sup>23</sup> H<sub>2</sub>O molecules).<br/>
+            <strong>Avogadro's Number (N<sub>A</sub>):</strong> The exact number of particles in one mole of any substance = <strong>6.022 &times; 10<sup>23</sup> mol<sup>&minus;1</sup></strong>.
+          </div>
+        </article>
+
+        <!-- CHAPTER 10 -->
+        <article class="note-section-card" id="chem-10" data-keywords="chemical formula table common names quick lime muriatic acid caustic potash laughing gas aqua fortis saltpetre limestone oil of vitriol blue vitriol baking soda bleaching powder slaked lime plaster of paris potash alum gypsum washing soda">
+          <h2><span class="num">10</span> Complete Chemical Formulas &amp; Common Names Directory</h2>
+          <span class="note-subheading">All 28 Essential Compounds with Chemical Formula, IUPAC/Chemical Name, and Common Name</span>
+
+          <div class="table-responsive mt-3">
+            <table class="table table-bordered table-hw align-middle mb-0">
+              <thead>
+                <tr>
+                  <th>#</th>
+                  <th>Chemical Formula</th>
+                  <th>Chemical Name</th>
+                  <th>Common Name</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr><td>01</td><td><strong>CaO</strong></td><td>Calcium oxide</td><td><span class="imp">Quick lime</span></td></tr>
+                <tr><td>02</td><td><strong>HCl</strong></td><td>Hydrochloric acid</td><td><span class="imp amber">Muriatic acid</span></td></tr>
+                <tr><td>03</td><td><strong>KOH</strong></td><td>Potassium hydroxide</td><td>Caustic potash</td></tr>
+                <tr><td>04</td><td><strong>CH<sub>4</sub></strong></td><td>Methane</td><td>Natural gas (Marsh gas)</td></tr>
+                <tr><td>05</td><td><strong>NH<sub>3</sub></strong></td><td>Nitrogen trihydride</td><td>Ammonia</td></tr>
+                <tr><td>06</td><td><strong>N<sub>2</sub>O</strong></td><td>Nitrous oxide</td><td><span class="imp">Laughing gas</span></td></tr>
+                <tr><td>07</td><td><strong>NaCl</strong></td><td>Sodium chloride</td><td>Table salt</td></tr>
+                <tr><td>08</td><td><strong>NaOH</strong></td><td>Sodium hydroxide</td><td>Caustic soda</td></tr>
+                <tr><td>09</td><td><strong>HNO<sub>3</sub></strong></td><td>Nitric acid</td><td><span class="imp amber">Aqua fortis</span></td></tr>
+                <tr><td>10</td><td><strong>KNO<sub>3</sub></strong></td><td>Potassium nitrate</td><td>Saltpetre</td></tr>
+                <tr><td>11</td><td><strong>CaCO<sub>3</sub></strong></td><td>Calcium carbonate</td><td>Limestone (Marble / Chalk)</td></tr>
+                <tr><td>12</td><td><strong>H<sub>2</sub>SO<sub>4</sub></strong></td><td>Sulfuric acid</td><td><span class="imp">Oil of vitriol</span></td></tr>
+                <tr><td>13</td><td><strong>AgNO<sub>3</sub></strong></td><td>Silver nitrate</td><td>Lunar caustic</td></tr>
+                <tr><td>14</td><td><strong>CuSO<sub>4</sub> &middot; 5H<sub>2</sub>O</strong></td><td>Copper(II) sulfate pentahydrate</td><td><span class="imp amber">Blue vitriol</span></td></tr>
+                <tr><td>15</td><td><strong>H<sub>3</sub>PO<sub>4</sub></strong></td><td>Phosphoric acid</td><td>Orthophosphoric acid</td></tr>
+                <tr><td>16</td><td><strong>NaHCO<sub>3</sub></strong></td><td>Sodium bicarbonate</td><td><span class="imp">Baking soda</span></td></tr>
+                <tr><td>17</td><td><strong>CaOCl<sub>2</sub></strong></td><td>Calcium oxychloride</td><td>Bleaching powder</td></tr>
+                <tr><td>18</td><td><strong>Ca(OH)<sub>2</sub></strong></td><td>Calcium hydroxide</td><td>Slaked lime</td></tr>
+                <tr><td>19</td><td><strong>Fe<sub>2</sub>O<sub>3</sub> &middot; xH<sub>2</sub>O</strong></td><td>Hydrated ferric oxide / Ferric hydroxide</td><td>Rust</td></tr>
+                <tr><td>20</td><td><strong>CH<sub>3</sub>COOH</strong></td><td>Acetic acid (Ethanoic acid)</td><td><span class="imp">Vinegar</span></td></tr>
+                <tr><td>21</td><td><strong>C<sub>6</sub>H<sub>12</sub>O<sub>6</sub></strong></td><td>Glucose</td><td>Grape sugar</td></tr>
+                <tr><td>22</td><td><strong>K<sub>2</sub>Cr<sub>2</sub>O<sub>7</sub></strong></td><td>Potassium dichromate</td><td>Red chromate</td></tr>
+                <tr><td>23</td><td><strong>Ca(HCO<sub>3</sub>)<sub>2</sub></strong></td><td>Calcium bicarbonate</td><td>Bicarbonate of lime</td></tr>
+                <tr><td>24</td><td><strong>C<sub>12</sub>H<sub>22</sub>O<sub>11</sub></strong></td><td>Sucrose</td><td>Table sugar</td></tr>
+                <tr><td>25</td><td><strong>CaSO<sub>4</sub> &middot; 2H<sub>2</sub>O</strong></td><td>Calcium sulfate dihydrate</td><td><span class="imp amber">Gypsum</span></td></tr>
+                <tr><td>26</td><td><strong>Na<sub>2</sub>CO<sub>3</sub> &middot; 10H<sub>2</sub>O</strong></td><td>Sodium carbonate decahydrate</td><td>Washing soda</td></tr>
+                <tr><td>27</td><td><strong>CaSO<sub>4</sub> &middot; &frac12;H<sub>2</sub>O</strong></td><td>Calcium sulfate hemihydrate</td><td><span class="imp">Plaster of Paris</span></td></tr>
+                <tr><td>28</td><td><strong>KAl(SO<sub>4</sub>)<sub>2</sub> &middot; 12H<sub>2</sub>O</strong></td><td>Potassium aluminum sulfate dodecahydrate</td><td><span class="imp amber">Potash alum (Phitkari)</span></td></tr>
+              </tbody>
+            </table>
+          </div>
+        </article>
+
+        <!-- Empty Search Fallback -->
+        <div class="note-section-card text-center" id="searchEmpty" style="display: none;">
+          <i class="bi bi-search fs-2 text-muted d-block mb-2"></i>
+          <h5 class="fw-bold">No matching topic or formula found</h5>
+          <p class="small text-muted mb-0">Try searching for "Isotopes", "Lewis", "Plaster of Paris", "Sigma", or "Decomposition".</p>
+        </div>
+
+        <!-- CHAPTER 11: INTERACTIVE SELF-TEST QUIZ -->
+        <section class="note-section-card" id="chem-quiz">
+          <div class="d-flex justify-content-between align-items-center flex-wrap gap-2 mb-1">
+            <h2 class="mb-0"><span class="num">11</span> Chemistry Concept Self-Test</h2>
+            <span class="subject-pill-tag" id="quizScoreBadge">Score: 0 / 6</span>
+          </div>
+          <span class="note-subheading mb-3">Test your recall across isotopes, orbitals, bonding theories, and chemical formulas</span>
+          <div id="quizContainer" data-subject="chemistry"></div>
+        </section>
+      </div>
+    </div>
+  </main>
+
+  <!-- Wave + Footer -->
+  <svg class="wave-sep" viewBox="0 0 1440 64" fill="none" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="none">
+    <path d="M0 32C320 74 640 -10 960 32C1200 62 1340 48 1440 32V64H0V32Z" fill="#0B1220" />
+  </svg>
+  <footer class="footer-hw">
+    <div class="container d-flex flex-column flex-sm-row justify-content-between align-items-center gap-2 text-center">
+      <div class="small">&copy; 2026 Guiding Soul's &mdash; Chemistry Reference</div>
+      <div class="d-flex gap-3 small">
+        <a href="index.html">Home</a>
+        <a href="physics.html">Physics</a>
+        <a href="mathematics.html">Mathematics</a>
+        <a href="english.html">English</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scroll Ring -->
+  <div id="scrollTop" role="button" tabindex="0" aria-label="Scroll to top">
+    <svg viewBox="0 0 50 50"><circle cx="25" cy="25" r="22"></circle><circle class="progress" cx="25" cy="25" r="22"></circle></svg>
+    <i class="bi bi-arrow-up"></i>
+  </div>
+
+  <!-- Install App Modal -->
+  <div class="modal fade" id="appModal" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content rounded-4 p-2 shadow">
+        <div class="modal-header border-0">
+          <h5 class="modal-title fw-bold">Install Guiding Soul's</h5>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div class="modal-body pt-0">
+          <p class="small text-muted mb-3">Install Guiding Soul's on your phone or desktop for instant offline study access.</p>
+          <button type="button" class="btn-hw-primary w-100" id="triggerInstallBtn">Install Now</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" defer></script>
+  <script src="js/script.js" defer></script>
+</body>
+</html>

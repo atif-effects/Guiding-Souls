@@ -1,0 +1,444 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#16a34a" />
+  <title>Physics Notes | Guiding Soul's</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;600&family=Nunito+Sans:wght@400;600;700&family=Poppins:wght@500;600;700;800&display=swap" rel="stylesheet" />
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet" />
+  <link rel="manifest" href="manifest.json" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- Preloader -->
+  <div id="preloader" aria-hidden="true">
+    <div class="preload-ring"><i class="bi bi-atom preload-icon"></i></div>
+    <div class="preload-text">PHYSICS NOTES</div>
+  </div>
+
+  <!-- Side "Get App" Tab -->
+  <button type="button" class="side-get-app" id="sideGetAppBtn" aria-label="Install App">
+    <span class="app-dot"></span>
+    <span>Get App</span>
+  </button>
+
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg navbar-hw" id="mainNav">
+    <div class="container">
+      <a class="hw-logo" href="index.html">
+        <span class="hw-logo-mark"><i class="bi bi-mortarboard-fill"></i></span>
+        <span>Guiding Soul's<span class="dot">.</span></span>
+      </a>
+
+      <button class="navbar-toggler border-0 shadow-none" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu" aria-controls="navMenu" aria-expanded="false" aria-label="Toggle navigation">
+        <i class="bi bi-list fs-2 text-dark"></i>
+      </button>
+
+      <div class="collapse navbar-collapse" id="navMenu">
+        <ul class="navbar-nav ms-auto align-items-lg-center nav-hw gap-lg-1 mt-3 mt-lg-0">
+          <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link active" href="physics.html">Physics</a></li>
+          <li class="nav-item"><a class="nav-link" href="chemistry.html">Chemistry</a></li>
+          <li class="nav-item"><a class="nav-link" href="mathematics.html">Mathematics</a></li>
+          <li class="nav-item"><a class="nav-link" href="english.html">English</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Subject Header & Search -->
+  <header class="policy-hero">
+    <div class="container">
+      <div class="breadcrumb-hw">
+        <a href="index.html">Home</a>
+        <i class="bi bi-chevron-right mx-2"></i>
+        <span>Physics</span>
+      </div>
+      <span class="eyebrow mb-2"><i class="bi bi-atom"></i> Mechanics &amp; Vector Analysis</span>
+      <h1 class="section-title h1 mb-2">Physics Study Notes</h1>
+      <p class="section-sub mb-4">
+        Complete 10-chapter reference covering vectors, dot and cross products, kinematics, Newton's laws, linear momentum, projectile trajectories, and circular motion.
+      </p>
+
+      <div class="faq-search">
+        <i class="bi bi-search text-muted"></i>
+        <input type="search" id="noteSearch" placeholder="Search topic or formula (e.g., Torque, Cross Product, Inertia)..." aria-label="Search Physics notes" />
+        <button type="button" class="clear-btn" id="noteClear" aria-label="Clear search"><i class="bi bi-x"></i></button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Main Two-Column Documentation Layout -->
+  <main class="container pb-5">
+    <div class="policy-layout">
+      <!-- Sticky Left TOC (Scrollspy) -->
+      <aside class="policy-toc">
+        <h6>Chapter Contents</h6>
+        <ul id="policyToc">
+          <li><a href="#topic-1" class="active">01. Scalars &amp; Vectors</a></li>
+          <li><a href="#topic-2">02. Addition of Vectors</a></li>
+          <li><a href="#topic-3">03. Scalar (Dot) Product</a></li>
+          <li><a href="#topic-4">04. Vector (Cross) Product</a></li>
+          <li><a href="#topic-5">05. Rest, Motion &amp; Kinematics</a></li>
+          <li><a href="#topic-6">06. Newton's Laws &amp; Inertia</a></li>
+          <li><a href="#topic-7">07. Momentum &amp; Conservation</a></li>
+          <li><a href="#topic-8">08. Projectile Motion</a></li>
+          <li><a href="#topic-9">09. Angular Kinematics</a></li>
+          <li><a href="#topic-10">10. Centripetal Force</a></li>
+          <li><a href="#quick-quiz">11. Concept Self-Test</a></li>
+        </ul>
+      </aside>
+
+      <!-- Right Notes Content -->
+      <div>
+        <!-- Topic 01 -->
+        <article class="note-section-card" id="topic-1" data-keywords="scalar vector unit vector null position rectangular components magnitude direction">
+          <div class="row g-4 align-items-center">
+            <div class="col-lg-8">
+              <h2><span class="num">01</span> Scalars, Vectors &amp; Rectangular Components</h2>
+              <p>Physical quantities are classified into two primary categories based on directional properties:</p>
+              <ul>
+                <li><strong>Scalar Quantities:</strong> Quantities completely specified by magnitude (a numerical value with an appropriate unit) alone. Examples: Mass, Time, Speed, Distance, Work, and Energy.</li>
+                <li><strong>Vector Quantities:</strong> Quantities requiring both magnitude and a specific direction, obeying vector addition rules. Examples: Displacement, Velocity, Acceleration, Force, Torque, and Momentum.</li>
+                <li><strong>Unit Vector (â):</strong> A dimensionless vector of magnitude exactly <strong>1</strong> used solely to specify direction.</li>
+                <li><strong>Null (Zero) Vector (0⃗):</strong> A vector with zero magnitude and an arbitrary direction, such as A⃗ + (−A⃗) = 0⃗.</li>
+              </ul>
+              <div class="policy-callout">
+                <span class="callout-title">Core Vector Equations</span>
+                Unit Vector: &nbsp; â = A⃗ / |A⃗| &nbsp;&nbsp;|&nbsp;&nbsp; 3D Form: &nbsp; A⃗ = Aₓ î + Aᵧ ĵ + A₂ k̂<br/>
+                Components: &nbsp; Aₓ = A cosθ , &nbsp; Aᵧ = A sinθ<br/>
+                Magnitude: &nbsp; |A⃗| = √(Aₓ² + Aᵧ²) &nbsp;&nbsp;|&nbsp;&nbsp; Angle: &nbsp; θ = tan⁻¹(Aᵧ / Aₓ)
+              </div>
+            </div>
+            <div class="col-lg-4">
+              <div class="diagram-box">
+                <svg width="230" height="160" viewBox="0 0 240 165" aria-label="Rectangular components diagram">
+                  <line x1="35" y1="135" x2="215" y2="135" stroke="#94a3b8" stroke-width="2" />
+                  <line x1="35" y1="135" x2="35" y2="18" stroke="#94a3b8" stroke-width="2" />
+                  <line x1="175" y1="42" x2="175" y2="135" stroke="#0ea5e9" stroke-width="2" class="svg-dash-flow" />
+                  <line x1="35" y1="42" x2="175" y2="42" stroke="#f59e0b" stroke-width="2" class="svg-dash-flow" />
+                  <line x1="35" y1="135" x2="172" y2="44" stroke="#16a34a" stroke-width="3.5" stroke-linecap="round" />
+                  <polygon points="177,41 164,43 170,53" fill="#16a34a" />
+                  <text x="102" y="76" fill="#0f7a37" font-size="13" font-weight="700">A⃗</text>
+                  <text x="95" y="153" fill="#0369a1" font-size="12" font-weight="600">Aₓ = A cosθ</text>
+                  <text x="180" y="92" fill="#d97706" font-size="12" font-weight="600">Aᵧ</text>
+                  <text x="62" y="127" fill="#64748b" font-size="12">θ</text>
+                </svg>
+                <div class="diagram-caption">Resolution of Vector A⃗ into Aₓ and Aᵧ</div>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- Topic 02 -->
+        <article class="note-section-card" id="topic-2" data-keywords="addition of vectors head to tail rule commutative resultant rectangular components">
+          <div class="row g-4 align-items-center">
+            <div class="col-lg-8">
+              <h2><span class="num">02</span> Addition of Vectors</h2>
+              <ul>
+                <li><strong>Head-to-Tail Rule:</strong> Place the tail of the second vector B⃗ at the head of the first vector A⃗. The resultant vector R⃗ is drawn from the tail of the first vector to the head of the last vector.</li>
+                <li><strong>Commutative Property:</strong> Vector addition is independent of order: A⃗ + B⃗ = B⃗ + A⃗.</li>
+                <li><strong>Associative Property:</strong> (A⃗ + B⃗) + C⃗ = A⃗ + (B⃗ + C⃗).</li>
+                <li><strong>Vector Subtraction:</strong> Defined as A⃗ − B⃗ = A⃗ + (−B⃗), where −B⃗ has equal magnitude and opposite direction (180°).</li>
+              </ul>
+              <div class="policy-callout">
+                <span class="callout-title">Analytical Resultant Formulas</span>
+                Rₓ = Aₓ + Bₓ &nbsp;,&nbsp; Rᵧ = Aᵧ + Bᵧ<br/>
+                Magnitude: &nbsp; R = √(Rₓ² + Rᵧ²) = √(A² + B² + 2AB cosθ)<br/>
+                Direction: &nbsp; φ = tan⁻¹(Rᵧ / Rₓ)
+              </div>
+            </div>
+            <div class="col-lg-4">
+              <div class="diagram-box">
+                <svg width="230" height="160" viewBox="0 0 240 165" aria-label="Head to tail vector addition">
+                  <line x1="25" y1="130" x2="135" y2="130" stroke="#0ea5e9" stroke-width="3" />
+                  <polygon points="140,130 129,124 129,136" fill="#0ea5e9" />
+                  <line x1="140" y1="130" x2="195" y2="45" stroke="#f59e0b" stroke-width="3" />
+                  <polygon points="198,40 187,47 197,53" fill="#f59e0b" />
+                  <line x1="25" y1="130" x2="192" y2="43" stroke="#16a34a" stroke-width="3.2" class="svg-dash-flow" />
+                  <text x="75" y="148" fill="#0369a1" font-size="13" font-weight="700">A⃗</text>
+                  <text x="176" y="92" fill="#d97706" font-size="13" font-weight="700">B⃗</text>
+                  <text x="86" y="76" fill="#0f7a37" font-size="13" font-weight="700">R⃗ = A⃗ + B⃗</text>
+                </svg>
+                <div class="diagram-caption">Head-to-Tail Triangle Rule</div>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- Topic 03 -->
+        <article class="note-section-card" id="topic-3" data-keywords="scalar product dot product work cosine orthogonal unit vectors">
+          <h2><span class="num">03</span> Scalar Product (Dot Product)</h2>
+          <p>
+            When the multiplication of two vectors yields a <strong>scalar quantity</strong>, it is called the Scalar or Dot Product. It equals the product of their magnitudes and the cosine of the smaller angle θ between them.
+          </p>
+          <div class="policy-callout">
+            <span class="callout-title">Dot Product Equations</span>
+            A⃗ · B⃗ = A B cosθ<br/>
+            Component Form: &nbsp; A⃗ · B⃗ = AₓBₓ + AᵧBᵧ + A₂B₂<br/>
+            Physical Application (Work): &nbsp; W = F⃗ · d⃗ = F d cosθ &nbsp; (SI Unit: Joule)
+          </div>
+          <ul>
+            <li><strong>Commutative Law:</strong> A⃗ · B⃗ = B⃗ · A⃗</li>
+            <li><strong>Perpendicular Vectors (θ = 90°):</strong> A⃗ · B⃗ = AB cos 90° = 0</li>
+            <li><strong>Parallel Vectors (θ = 0°):</strong> A⃗ · B⃗ = AB cos 0° = AB (Maximum)</li>
+            <li><strong>Orthogonal Unit Vectors:</strong> î·î = ĵ·ĵ = k̂·k̂ = 1, whereas î·ĵ = ĵ·k̂ = k̂·î = 0</li>
+          </ul>
+        </article>
+
+        <!-- Topic 04 -->
+        <article class="note-section-card" id="topic-4" data-keywords="vector product cross product torque right hand rule parallelogram">
+          <h2><span class="num">04</span> Vector Product (Cross Product)</h2>
+          <p>
+            When the product of two vectors produces another <strong>vector quantity</strong> oriented perpendicular to the plane containing both vectors (determined by the Right-Hand Rule), it is termed the Cross Product.
+          </p>
+          <div class="policy-callout">
+            <span class="callout-title">Cross Product &amp; Torque Equations</span>
+            A⃗ × B⃗ = (A B sinθ) n̂ &nbsp;&nbsp;|&nbsp;&nbsp; Magnitude: |A⃗ × B⃗| = A B sinθ<br/>
+            Torque (Moment of Force): &nbsp; τ⃗ = r⃗ × F⃗ &nbsp; (SI Unit: N·m)<br/>
+            Unit Vectors: &nbsp; î × ĵ = k̂ , &nbsp; ĵ × k̂ = î , &nbsp; k̂ × î = ĵ &nbsp; (and î × î = 0)
+          </div>
+          <div class="table-responsive mt-3">
+            <table class="table table-bordered align-middle mb-0">
+              <thead class="table-light">
+                <tr>
+                  <th>Property</th>
+                  <th>Scalar (Dot) Product (A⃗ · B⃗)</th>
+                  <th>Vector (Cross) Product (A⃗ × B⃗)</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td><strong>Output Type</strong></td>
+                  <td>Scalar (magnitude only)</td>
+                  <td>Vector (magnitude + direction n̂)</td>
+                </tr>
+                <tr>
+                  <td><strong>Commutative?</strong></td>
+                  <td>Yes: A⃗ · B⃗ = B⃗ · A⃗</td>
+                  <td>Anti-commutative: A⃗ × B⃗ = −(B⃗ × A⃗)</td>
+                </tr>
+                <tr>
+                  <td><strong>Zero Condition</strong></td>
+                  <td>Perpendicular vectors (θ = 90°)</td>
+                  <td>Parallel or anti-parallel vectors (θ = 0°, 180°)</td>
+                </tr>
+                <tr>
+                  <td><strong>Geometric Meaning</strong></td>
+                  <td>Projection of one vector along another</td>
+                  <td>Area of the parallelogram formed by A⃗ and B⃗</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </article>
+
+        <!-- Topic 05 -->
+        <article class="note-section-card" id="topic-5" data-keywords="rest motion displacement velocity acceleration kinematics equations uniform">
+          <h2><span class="num">05</span> Rest, Motion &amp; Equations of Kinematics</h2>
+          <ul>
+            <li><strong>Rest:</strong> A body is at rest if it does not change its position with respect to its immediate surroundings.</li>
+            <li><strong>Motion:</strong> A body is in motion if it continuously changes its position with respect to its surroundings (rest and motion are relative states).</li>
+            <li><strong>Displacement (d⃗):</strong> The shortest directed distance between two points (Vector, SI unit: meter, m).</li>
+            <li><strong>Velocity (v⃗):</strong> The time rate of change of displacement: v⃗ = Δd⃗ / Δt (SI unit: m/s).</li>
+            <li><strong>Acceleration (a⃗):</strong> The time rate of change of velocity: a⃗ = (v_f − v_i) / t (SI unit: m/s²).</li>
+          </ul>
+          <div class="policy-callout">
+            <span class="callout-title">Equations of Uniformly Accelerated Motion</span>
+            1st Equation: &nbsp; v_f = v_i + a t<br/>
+            2nd Equation: &nbsp; S = v_i t + ½ a t²<br/>
+            3rd Equation: &nbsp; 2 a S = v_f² − v_i²
+          </div>
+        </article>
+
+        <!-- Topic 06 -->
+        <article class="note-section-card" id="topic-6" data-keywords="newton laws of motion inertia first second third law force mass acceleration">
+          <h2><span class="num">06</span> Newton's Laws of Motion &amp; Inertia</h2>
+          <ul>
+            <li><strong>Newton's First Law (Law of Inertia):</strong> Every body continues in its state of rest or uniform straight-line motion unless acted upon by an unbalanced external force.</li>
+            <li><strong>Inertia:</strong> The intrinsic property of matter by which it resists any change in its state of rest or uniform motion. <strong>Mass</strong> is the quantitative measure of inertia.</li>
+            <li><strong>Newton's Second Law:</strong> A net force acting on a body produces an acceleration in the direction of the force that is directly proportional to the net force and inversely proportional to the body's mass.</li>
+            <li><strong>Newton's Third Law:</strong> To every action there is always an equal and opposite reaction (F⃗_AB = −F⃗_BA), acting on two different interacting bodies.</li>
+          </ul>
+          <div class="policy-callout">
+            <span class="callout-title">Force &amp; Weight Relations</span>
+            F⃗ = m a⃗ &nbsp;&nbsp;|&nbsp;&nbsp; 1 Newton (N) = 1 kg · m/s²<br/>
+            Weight: &nbsp; W = m g &nbsp; (where g ≈ 9.8 m/s² near Earth's surface)
+          </div>
+        </article>
+
+        <!-- Topic 07 -->
+        <article class="note-section-card" id="topic-7" data-keywords="momentum impulse conservation of momentum isolated system collision">
+          <h2><span class="num">07</span> Linear Momentum &amp; Law of Conservation</h2>
+          <ul>
+            <li><strong>Linear Momentum (p⃗):</strong> The product of a moving body's mass and velocity. It is a vector oriented along the velocity vector.</li>
+            <li><strong>Impulse (J⃗):</strong> The product of a large force acting for a very short time interval Δt, equal to the total change in linear momentum.</li>
+            <li><strong>Conservation of Linear Momentum:</strong> The total linear momentum of an <em>isolated system</em> (subject to zero external net force) remains constant over time.</li>
+          </ul>
+          <div class="policy-callout">
+            <span class="callout-title">Momentum &amp; Collision Equations</span>
+            Momentum: &nbsp; p⃗ = m v⃗ &nbsp; (SI Unit: kg·m/s or N·s)<br/>
+            Force-Momentum Form: &nbsp; F⃗ = Δp⃗ / Δt<br/>
+            Impulse: &nbsp; J⃗ = F⃗ × Δt = m v_f − m v_i<br/>
+            Conservation Law: &nbsp; m₁u₁ + m₂u₂ = m₁v₁ + m₂v₂
+          </div>
+        </article>
+
+        <!-- Topic 08 -->
+        <article class="note-section-card" id="topic-8" data-keywords="projectile motion trajectory height range time of flight 45 degrees gravity">
+          <div class="row g-4 align-items-center">
+            <div class="col-lg-8">
+              <h2><span class="num">08</span> Projectile Motion</h2>
+              <p>
+                Two-dimensional motion of an object launched with initial velocity v_i at an angle θ above the horizontal, moving solely under the influence of gravity along a parabolic trajectory.
+              </p>
+              <ul>
+                <li><strong>Horizontal Component (v_ix = v_i cosθ):</strong> Neglecting air resistance, horizontal acceleration a_x = 0, so horizontal velocity remains constant.</li>
+                <li><strong>Vertical Component (v_iy = v_i sinθ):</strong> Vertical acceleration a_y = −g; at maximum height, vertical velocity becomes zero (v_fy = 0).</li>
+                <li><strong>Maximum Range Condition:</strong> Range is maximized when sin 2θ = 1, giving <strong>θ = 45°</strong>.</li>
+              </ul>
+              <div class="policy-callout">
+                <span class="callout-title">Projectile Key Equations</span>
+                Time of Flight: &nbsp; T = (2 v_i sinθ) / g<br/>
+                Maximum Height: &nbsp; H = (v_i² sin²θ) / (2 g)<br/>
+                Horizontal Range: &nbsp; R = (v_i² sin2θ) / g &nbsp;&nbsp;|&nbsp;&nbsp; R_max = v_i² / g (at 45°)
+              </div>
+            </div>
+            <div class="col-lg-4">
+              <div class="diagram-box">
+                <svg width="240" height="160" viewBox="0 0 260 165" aria-label="Projectile trajectory animation">
+                  <line x1="15" y1="138" x2="245" y2="138" stroke="#94a3b8" stroke-width="2" />
+                  <path d="M 25 135 Q 130 15 235 135" fill="none" stroke="#16a34a" stroke-width="2.5" stroke-dasharray="5 4" />
+                  <line x1="130" y1="75" x2="130" y2="138" stroke="#0ea5e9" stroke-width="1.5" stroke-dasharray="3 3" />
+                  <circle r="6" fill="#f59e0b" class="svg-projectile-dot" />
+                  <text x="135" y="108" fill="#0369a1" font-size="11" font-weight="600">H_max</text>
+                  <text x="112" y="154" fill="#64748b" font-size="11" font-weight="600">Range (R)</text>
+                </svg>
+                <div class="diagram-caption">Parabolic Projectile Trajectory</div>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- Topic 09 -->
+        <article class="note-section-card" id="topic-9" data-keywords="angular displacement velocity acceleration radian circular motion">
+          <div class="row g-4 align-items-center">
+            <div class="col-lg-8">
+              <h2><span class="num">09</span> Angular Kinematics</h2>
+              <ul>
+                <li><strong>Angular Displacement (θ):</strong> The angle subtended at the center of a circle by a moving radius vector. SI unit: <strong>Radian (rad)</strong>, where 1 rev = 2π rad = 360°.</li>
+                <li><strong>Angular Velocity (ω):</strong> Time rate of change of angular displacement: ω = Δθ / Δt (SI unit: rad/s).</li>
+                <li><strong>Angular Acceleration (α):</strong> Time rate of change of angular velocity: α = Δω / Δt (SI unit: rad/s²).</li>
+              </ul>
+              <div class="policy-callout">
+                <span class="callout-title">Linear &amp; Angular Relations</span>
+                Arc Length: &nbsp; S = r θ &nbsp;&nbsp;|&nbsp;&nbsp; Tangential Speed: &nbsp; v = r ω &nbsp; (v⃗ = ω⃗ × r⃗)<br/>
+                Tangential Acceleration: &nbsp; a_t = r α &nbsp;&nbsp;|&nbsp;&nbsp; Time Period: &nbsp; T = 2π / ω = 1 / f
+              </div>
+            </div>
+            <div class="col-lg-4">
+              <div class="diagram-box">
+                <svg width="230" height="160" viewBox="0 0 240 165" aria-label="Circular motion diagram">
+                  <circle cx="120" cy="85" r="55" fill="none" stroke="#16a34a" stroke-width="2.5" stroke-dasharray="6 4" />
+                  <g class="svg-orbit-wheel">
+                    <line x1="120" y1="85" x2="175" y2="85" stroke="#0ea5e9" stroke-width="2.5" />
+                    <circle cx="175" cy="85" r="7" fill="#f59e0b" />
+                  </g>
+                  <circle cx="120" cy="85" r="4" fill="#0f7a37" />
+                  <text x="138" y="79" fill="#0369a1" font-size="12" font-weight="700">r</text>
+                  <text x="186" y="88" fill="#d97706" font-size="12" font-weight="700">v = rω</text>
+                </svg>
+                <div class="diagram-caption">Uniform Circular Rotation (ω, r, v)</div>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- Topic 10 -->
+        <article class="note-section-card" id="topic-10" data-keywords="centripetal acceleration centripetal force bank road circular path">
+          <h2><span class="num">10</span> Centripetal Acceleration &amp; Centripetal Force</h2>
+          <p>
+            In uniform circular motion, speed remains constant while the direction of velocity changes continuously. The inward radial acceleration and force responsible for bending the path into a circle are called Centripetal Acceleration and Centripetal Force.
+          </p>
+          <div class="policy-callout">
+            <span class="callout-title">Centripetal Equations</span>
+            Centripetal Acceleration: &nbsp; a_c = v² / r = r ω²<br/>
+            Centripetal Force: &nbsp; F_c = m a_c = (m v²) / r = m r ω²<br/>
+            Banking of Curved Tracks: &nbsp; tanθ = v² / (r g)
+          </div>
+          <div class="policy-callout warn mb-0">
+            <span class="callout-title">Key Exam Insight</span>
+            Because centripetal force always acts at 90° perpendicular to the instantaneous displacement, the work done by a centripetal force is always <strong>Zero</strong> (W = F_c d cos 90° = 0).
+          </div>
+        </article>
+
+        <!-- Empty Search Fallback -->
+        <div class="note-section-card text-center" id="searchEmpty" style="display: none;">
+          <i class="bi bi-search fs-2 text-muted d-block mb-2"></i>
+          <h5 class="fw-bold">No matching topic found</h5>
+          <p class="small text-muted mb-0">Try searching for keywords like "Torque", "Projectile", "Momentum", or "Newton".</p>
+        </div>
+
+        <!-- Concept Self-Test Quiz -->
+        <section class="note-section-card" id="quick-quiz">
+          <div class="d-flex justify-content-between align-items-center flex-wrap gap-2 mb-3">
+            <h2 class="mb-0"><span class="num">11</span> Concept Self-Test</h2>
+            <span class="subject-pill-tag" id="quizScoreBadge">Score: 0 / 4</span>
+          </div>
+          <div id="quizContainer"></div>
+        </section>
+      </div>
+    </div>
+  </main>
+
+  <!-- Wave + Footer -->
+  <svg class="wave-sep" viewBox="0 0 1440 64" fill="none" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="none">
+    <path d="M0 32C320 74 640 -10 960 32C1200 62 1340 48 1440 32V64H0V32Z" fill="#0B1220" />
+  </svg>
+  <footer class="footer-hw">
+    <div class="container">
+      <div class="d-flex flex-column flex-sm-row justify-content-between align-items-center gap-2 text-center">
+        <div class="small">&copy; 2026 Guiding Soul's &mdash; Physics Reference</div>
+        <div class="d-flex gap-3 small">
+          <a href="index.html">Home</a>
+          <a href="chemistry.html">Chemistry</a>
+          <a href="mathematics.html">Mathematics</a>
+          <a href="english.html">English</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scroll Progress Ring -->
+  <div id="scrollTop" role="button" tabindex="0" aria-label="Scroll to top">
+    <svg viewBox="0 0 52 52"><circle cx="26" cy="26" r="23"></circle><circle class="progress" cx="26" cy="26" r="23"></circle></svg>
+    <i class="bi bi-arrow-up"></i>
+  </div>
+
+  <!-- Install Modal -->
+  <div class="modal fade" id="appModal" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content border-0 rounded-4 p-2 shadow">
+        <div class="modal-header border-0">
+          <h5 class="modal-title fw-bold">Install Guiding Soul's</h5>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div class="modal-body pt-0">
+          <p class="small text-muted mb-3">Install Guiding Soul's on your phone or PC for offline study access.</p>
+          <button type="button" class="btn-hw-primary w-100" id="triggerInstallBtn">Install Now</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" defer></script>
+  <script src="js/script.js" defer></script>
+</body>
+</html>

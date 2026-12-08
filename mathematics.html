@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#16a34a" />
+  <title>Mathematics Notes | Guiding Soul's</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;600&family=Nunito+Sans:wght@400;600;700&family=Poppins:wght@500;600;700;800&display=swap" rel="stylesheet" />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <nav class="navbar navbar-expand-lg navbar-hw" id="mainNav">
+    <div class="container">
+      <a class="hw-logo" href="index.html">
+        <span class="hw-logo-mark"><i class="bi bi-mortarboard-fill"></i></span>
+        <span>Guiding Soul's<span class="dot">.</span></span>
+      </a>
+      <button class="navbar-toggler border-0 shadow-none" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu" aria-label="Toggle navigation">
+        <i class="bi bi-list fs-2 text-dark"></i>
+      </button>
+      <div class="collapse navbar-collapse" id="navMenu">
+        <ul class="navbar-nav ms-auto align-items-lg-center nav-hw gap-lg-1 mt-3 mt-lg-0">
+          <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="physics.html">Physics</a></li>
+          <li class="nav-item"><a class="nav-link" href="chemistry.html">Chemistry</a></li>
+          <li class="nav-item"><a class="nav-link active" href="mathematics.html">Mathematics</a></li>
+          <li class="nav-item"><a class="nav-link" href="english.html">English</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <header class="policy-hero">
+    <div class="container">
+      <div class="breadcrumb-hw">
+        <a href="index.html">Home</a><i class="bi bi-chevron-right mx-2"></i><span>Mathematics</span>
+      </div>
+      <span class="eyebrow mb-2"><i class="bi bi-calculator"></i> Calculus, Algebra &amp; Trigonometry</span>
+      <h1 class="section-title h1 mb-2">Mathematics Study Notes</h1>
+      <p class="section-sub mb-4">Essential differentiation rules, quadratic equations, trigonometric identities, matrices, and sequences.</p>
+      <div class="faq-search">
+        <i class="bi bi-search text-muted"></i>
+        <input type="search" id="noteSearch" placeholder="Search formula or rule (e.g., Power Rule, Quadratic, Sin, Matrix)..." />
+        <button type="button" class="clear-btn" id="noteClear"><i class="bi bi-x"></i></button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container pb-5">
+    <div class="policy-layout">
+      <aside class="policy-toc">
+        <h6>Chapters</h6>
+        <ul id="policyToc">
+          <li><a href="#calculus" class="active">01. Differential Calculus</a></li>
+          <li><a href="#quadratics">02. Quadratic Equations</a></li>
+          <li><a href="#trig">03. Trigonometric Identities</a></li>
+          <li><a href="#matrices">04. Matrices &amp; Determinants</a></li>
+          <li><a href="#sequences">05. Sequences &amp; Series</a></li>
+        </ul>
+      </aside>
+
+      <div>
+        <article class="note-section-card" id="calculus">
+          <h2><span class="num">01</span> Differential Calculus &amp; Derivative Rules</h2>
+          <p>The derivative f'(x) measures the instantaneous rate of change of a function f(x) with respect to x.</p>
+          <div class="policy-callout">
+            <span class="callout-title">Core Differentiation Formulas</span>
+            Definition: &nbsp; f'(x) = lim(h&rarr;0) [f(x + h) &minus; f(x)] / h<br/>
+            Power Rule: &nbsp; d/dx (xⁿ) = n xⁿ⁻¹ &nbsp;&nbsp;|&nbsp;&nbsp; Constant Rule: &nbsp; d/dx (c) = 0<br/>
+            Product Rule: &nbsp; d/dx [u &middot; v] = u (dv/dx) + v (du/dx)<br/>
+            Quotient Rule: &nbsp; d/dx [u / v] = [v (du/dx) &minus; u (dv/dx)] / v&sup2;<br/>
+            Chain Rule: &nbsp; dy/dx = (dy/du) &middot; (du/dx)
+          </div>
+        </article>
+
+        <article class="note-section-card" id="quadratics">
+          <h2><span class="num">02</span> Quadratic Equations &amp; Discriminant</h2>
+          <p>Standard quadratic form: <strong>ax&sup2; + bx + c = 0</strong> (where a &ne; 0).</p>
+          <div class="policy-callout">
+            <span class="callout-title">Quadratic Formula &amp; Root Relations</span>
+            Roots: &nbsp; x = [&minus;b &plusmn; &radic;(b&sup2; &minus; 4ac)] / (2a)<br/>
+            Discriminant (&Delta;): &nbsp; &Delta; = b&sup2; &minus; 4ac<br/>
+            Sum of Roots: &nbsp; &alpha; + &beta; = &minus;b / a &nbsp;&nbsp;|&nbsp;&nbsp; Product of Roots: &nbsp; &alpha;&beta; = c / a
+          </div>
+          <ul>
+            <li><strong>&Delta; &gt; 0:</strong> Roots are real and unequal.</li>
+            <li><strong>&Delta; = 0:</strong> Roots are real and equal.</li>
+            <li><strong>&Delta; &lt; 0:</strong> Roots are complex conjugates.</li>
+          </ul>
+        </article>
+
+        <article class="note-section-card" id="trig">
+          <h2><span class="num">03</span> Fundamental Trigonometric Identities</h2>
+          <div class="policy-callout">
+            <span class="callout-title">Pythagorean &amp; Double-Angle Identities</span>
+            sin&sup2;&theta; + cos&sup2;&theta; = 1 &nbsp;&nbsp;|&nbsp;&nbsp; 1 + tan&sup2;&theta; = sec&sup2;&theta; &nbsp;&nbsp;|&nbsp;&nbsp; 1 + cot&sup2;&theta; = csc&sup2;&theta;<br/>
+            sin(2&theta;) = 2 sin&theta; cos&theta; &nbsp;&nbsp;|&nbsp;&nbsp; cos(2&theta;) = cos&sup2;&theta; &minus; sin&sup2;&theta;<br/>
+            Law of Sines: &nbsp; a / sin A = b / sin B = c / sin C
+          </div>
+        </article>
+
+        <article class="note-section-card" id="matrices">
+          <h2><span class="num">04</span> Matrices &amp; Determinants</h2>
+          <div class="policy-callout">
+            <span class="callout-title">2&times;2 Matrix Determinant &amp; Inverse</span>
+            For A = [[a, b], [c, d]]: &nbsp; |A| = ad &minus; bc<br/>
+            Inverse: &nbsp; A⁻¹ = (1 / |A|) &middot; [[d, &minus;b], [&minus;c, a]] &nbsp; (exists if |A| &ne; 0)
+          </div>
+        </article>
+
+        <article class="note-section-card" id="sequences">
+          <h2><span class="num">05</span> Arithmetic &amp; Geometric Progressions</h2>
+          <div class="policy-callout">
+            <span class="callout-title">AP &amp; GP nth Term and Sum</span>
+            Arithmetic (AP): &nbsp; aₙ = a₁ + (n &minus; 1)d &nbsp;&nbsp;|&nbsp;&nbsp; Sₙ = (n / 2)[2a₁ + (n &minus; 1)d]<br/>
+            Geometric (GP): &nbsp; aₙ = a₁ rⁿ⁻¹ &nbsp;&nbsp;|&nbsp;&nbsp; Sₙ = a₁(1 &minus; rⁿ) / (1 &minus; r)
+          </div>
+        </article>
+      </div>
+    </div>
+  </main>
+
+  <svg class="wave-sep" viewBox="0 0 1440 64" fill="none" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="none">
+    <path d="M0 32C320 74 640 -10 960 32C1200 62 1340 48 1440 32V64H0V32Z" fill="#0B1220" />
+  </svg>
+  <footer class="footer-hw">
+    <div class="container d-flex flex-column flex-sm-row justify-content-between align-items-center gap-2 text-center">
+      <div class="small">&copy; 2026 Guiding Soul's &mdash; Mathematics Reference</div>
+      <div class="d-flex gap-3 small">
+        <a href="index.html">Home</a><a href="physics.html">Physics</a><a href="chemistry.html">Chemistry</a><a href="english.html">English</a>
+      </div>
+    </div>
+  </footer>
+
+  <div id="scrollTop" role="button" tabindex="0" aria-label="Scroll to top">
+    <svg viewBox="0 0 52 52"><circle cx="26" cy="26" r="23"></circle><circle class="progress" cx="26" cy="26" r="23"></circle></svg>
+    <i class="bi bi-arrow-up"></i>
+  </div>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" defer></script>
+  <script src="js/script.js" defer></script>
+</body>
+</html>

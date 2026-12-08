@@ -1,0 +1,27 @@
+{
+  "appName": "Guiding Soul's",
+  "subject": "Physics",
+  "totalTopics": 10,
+  "quiz": [
+    {
+      "q": "1. If two non-zero vectors A and B are perpendicular (θ = 90°), their Scalar (Dot) Product is:",
+      "options": ["AB", "Zero (0)", "−AB", "A / B"],
+      "answer": 1
+    },
+    {
+      "q": "2. At what launch angle does a projectile achieve its maximum horizontal range?",
+      "options": ["30°", "45°", "60°", "90°"],
+      "answer": 1
+    },
+    {
+      "q": "3. Which physical quantity is the direct measure of a body's inertia?",
+      "options": ["Velocity", "Force", "Mass", "Momentum"],
+      "answer": 2
+    },
+    {
+      "q": "4. What is the work done by a centripetal force on a body moving along a circular path?",
+      "options": ["mv² / r", "Zero (0)", "2πrF", "mrω²"],
+      "answer": 1
+    }
+  ]
+}

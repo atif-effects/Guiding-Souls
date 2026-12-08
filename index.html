@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#16a34a" />
+  <meta name="description" content="Guiding Soul's — Structured Academic Notes, Formulas & Animated Diagrams for Physics, Chemistry, Mathematics, and English." />
+  <title>Guiding Soul's | Academic Study Hub</title>
+
+  <script>
+    (function () {
+      var t = localStorage.getItem("gs-theme");
+      if (t) document.documentElement.setAttribute("data-theme", t);
+    })();
+  </script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Nunito+Sans:ital,wght@0,400;0,600;0,700;1,600&family=Poppins:wght@500;600;700;800&display=swap" rel="stylesheet" />
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet" />
+  <link rel="manifest" href="manifest.json" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- Preloader -->
+  <div id="preloader" aria-hidden="true">
+    <div class="preload-ring">
+      <i class="bi bi-journal-bookmark-fill preload-icon"></i>
+    </div>
+    <div class="preload-text">GUIDING SOUL'S</div>
+  </div>
+
+  <!-- Floating Side Get App Tab -->
+  <button type="button" class="side-get-app" id="sideGetAppBtn" aria-label="Install Guiding Soul's App">
+    <span class="app-dot"></span>
+    <span>Get App</span>
+  </button>
+
+  <!-- Navbar with Dark Mode Toggle -->
+  <nav class="navbar navbar-expand-lg navbar-hw" id="mainNav">
+    <div class="container">
+      <a class="hw-logo" href="index.html">
+        <span class="hw-logo-mark"><i class="bi bi-mortarboard-fill"></i></span>
+        <span>Guiding Soul's<span class="dot">.</span></span>
+      </a>
+
+      <div class="d-flex align-items-center gap-2 order-lg-3">
+        <button type="button" class="theme-toggle-btn" id="themeToggleBtn" aria-label="Toggle Dark or Light Mode" title="Toggle Dark Mode">
+          <i class="bi bi-moon-stars-fill" id="themeIcon"></i>
+        </button>
+        <button class="navbar-toggler border-0 shadow-none" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu" aria-controls="navMenu" aria-expanded="false" aria-label="Toggle navigation">
+          <i class="bi bi-list fs-2" style="color: var(--clr-text);"></i>
+        </button>
+      </div>
+
+      <div class="collapse navbar-collapse order-lg-2" id="navMenu">
+        <ul class="navbar-nav ms-auto align-items-lg-center nav-hw gap-lg-1 mt-3 mt-lg-0 me-lg-3">
+          <li class="nav-item"><a class="nav-link active" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="physics.html">Physics</a></li>
+          <li class="nav-item"><a class="nav-link" href="chemistry.html">Chemistry</a></li>
+          <li class="nav-item"><a class="nav-link" href="mathematics.html">Mathematics</a></li>
+          <li class="nav-item"><a class="nav-link" href="english.html">English</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- TOP HERO + IMMEDIATE SUBJECT SELECTION DOCK -->
+  <header class="hero-top-hub">
+    <div class="hero-glow" aria-hidden="true"></div>
+    <span class="blob blob-1" aria-hidden="true"></span>
+    <span class="blob blob-2" aria-hidden="true"></span>
+    <span class="blob blob-3" aria-hidden="true"></span>
+
+    <div class="container position-relative">
+      <!-- Compact Top Title & Italic Subheading -->
+      <div class="row align-items-center justify-content-between g-4 mb-4">
+        <div class="col-lg-8">
+          <span class="eyebrow mb-2">
+            <i class="bi bi-stars"></i> Interactive Academic Study Hub
+          </span>
+          <h1 class="hero-title mb-2">
+            Choose Your Subject &amp; Master
+            <span class="accent-underline">
+              Core Concepts
+              <svg viewBox="0 0 220 14" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M3 10C65 3 155 3 217 10" stroke="#F59E0B" stroke-width="5" stroke-linecap="round" />
+              </svg>
+            </span>
+          </h1>
+          <span class="note-subheading mt-1 mb-2">
+            Structured classroom notes, verified formulas, and 60fps animated diagrams for rapid revision.
+          </span>
+          <p class="section-sub mb-0">
+            Select any subject below to open <span class="imp">complete chapter notes</span>, <span class="imp amber">formula tables</span>, and interactive self-tests designed for both mobile and desktop screens.
+          </p>
+        </div>
+
+        <!-- Animated Looped Study Orb Visual -->
+        <div class="col-lg-4 d-none d-lg-flex justify-content-end">
+          <div class="diagram-box p-3 loop-float" style="width: 240px;">
+            <svg width="190" height="125" viewBox="0 0 200 130" aria-label="Animated academic atom orbit">
+              <circle cx="100" cy="65" r="14" fill="#16a34a" class="loop-pulse" />
+              <g class="loop-spin-slow">
+                <ellipse cx="100" cy="65" rx="76" ry="26" fill="none" stroke="#16a34a" stroke-width="2" stroke-dasharray="6 4" />
+                <circle cx="176" cy="65" r="5.5" fill="#f59e0b" />
+              </g>
+              <g class="loop-spin-rev">
+                <ellipse cx="100" cy="65" rx="26" ry="56" fill="none" stroke="#0ea5e9" stroke-width="2" />
+                <circle cx="100" cy="9" r="5.5" fill="#0ea5e9" />
+              </g>
+            </svg>
+            <div class="diagram-caption">60fps Visual Learning Engine</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- SUBJECT SELECTION DIV AT THE TOP -->
+      <section class="subject-dock" id="subjects" aria-label="Choose Your Subject">
+        <div class="d-flex flex-column flex-sm-row justify-content-between align-items-sm-center gap-2 mb-4">
+          <div>
+            <h2 class="h4 fw-bold mb-1">Select a Subject to Begin Studying</h2>
+            <span class="note-subheading mb-0">Equal structured coverage across all four core academic disciplines</span>
+          </div>
+          <span class="subject-pill-tag"><i class="bi bi-lightning-charge-fill me-1"></i> 4 Subjects Ready</span>
+        </div>
+
+        <div class="row g-4">
+          <!-- 1. PHYSICS -->
+          <div class="col-12 col-md-6 col-lg-3">
+            <div class="subject-card">
+              <div>
+                <div class="d-flex justify-content-between align-items-start">
+                  <div class="why-ic ic-emerald loop-float"><i class="bi bi-atom"></i></div>
+                  <span class="subject-pill-tag">10 Chapters</span>
+                </div>
+                <h3 class="h5 fw-bold mb-1">Physics</h3>
+                <span class="note-subheading">Mechanics, Vectors &amp; Circular Dynamics</span>
+                <p class="small text-muted mb-0">
+                  Covers <span class="imp">Scalars &amp; Vectors</span>, Dot &amp; Cross Products, Kinematics, Newton's Laws, Momentum, Projectile Motion, and Centripetal Force.
+                </p>
+              </div>
+              <a href="physics.html" class="btn-subject">
+                <span>Open Physics</span>
+                <i class="bi bi-arrow-right"></i>
+              </a>
+            </div>
+          </div>
+
+          <!-- 2. CHEMISTRY -->
+          <div class="col-12 col-md-6 col-lg-3">
+            <div class="subject-card">
+              <div>
+                <div class="d-flex justify-content-between align-items-start">
+                  <div class="why-ic ic-amber loop-float-delay"><i class="bi bi-eyedropper"></i></div>
+                  <span class="subject-pill-tag amber">10 Chapters</span>
+                </div>
+                <h3 class="h5 fw-bold mb-1">Chemistry</h3>
+                <span class="note-subheading">Atomic Structure, Bonding &amp; Reactions</span>
+                <p class="small text-muted mb-0">
+                  Covers <span class="imp amber">Electronic Configuration</span>, Isotopes, Ionic &amp; Covalent Bonds, Acids &amp; Bases, Reaction Types, and <span class="imp">28 Formulas</span>.
+                </p>
+              </div>
+              <a href="chemistry.html" class="btn-subject">
+                <span>Open Chemistry</span>
+                <i class="bi bi-arrow-right"></i>
+              </a>
+            </div>
+          </div>
+
+          <!-- 3. MATHEMATICS -->
+          <div class="col-12 col-md-6 col-lg-3">
+            <div class="subject-card">
+              <div>
+                <div class="d-flex justify-content-between align-items-start">
+                  <div class="why-ic ic-sky loop-float"><i class="bi bi-calculator"></i></div>
+                  <span class="subject-pill-tag sky">5 Chapters</span>
+                </div>
+                <h3 class="h5 fw-bold mb-1">Mathematics</h3>
+                <span class="note-subheading">Calculus, Algebra &amp; Trigonometry</span>
+                <p class="small text-muted mb-0">
+                  Covers <span class="imp">Power Rule &amp; Derivatives</span>, Quadratic Equations, Trigonometric Identities, Matrices, and Series.
+                </p>
+              </div>
+              <a href="mathematics.html" class="btn-subject">
+                <span>Open Mathematics</span>
+                <i class="bi bi-arrow-right"></i>
+              </a>
+            </div>
+          </div>
+
+          <!-- 4. ENGLISH -->
+          <div class="col-12 col-md-6 col-lg-3">
+            <div class="subject-card">
+              <div>
+                <div class="d-flex justify-content-between align-items-start">
+                  <div class="why-ic ic-coral loop-float-delay"><i class="bi bi-journal-text"></i></div>
+                  <span class="subject-pill-tag coral">5 Modules</span>
+                </div>
+                <h3 class="h5 fw-bold mb-1">English</h3>
+                <span class="note-subheading">Grammar, Essays &amp; Comprehension</span>
+                <p class="small text-muted mb-0">
+                  Covers <span class="imp amber">Tenses &amp; Agreement</span>, Active-Passive Voice, Direct-Indirect Narration, Essay Structure, and Precis rules.
+                </p>
+              </div>
+              <a href="english.html" class="btn-subject">
+                <span>Open English</span>
+                <i class="bi bi-arrow-right"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Stats Band -->
+      <div class="stats-band mt-5">
+        <div class="row g-0">
+          <div class="col-6 col-md-3 stat-item">
+            <div class="stat-num counter" data-target="4">4</div>
+            <div class="stat-label">Core Subjects</div>
+          </div>
+          <div class="col-6 col-md-3 stat-item">
+            <div class="stat-num counter" data-target="30">30</div>
+            <div class="stat-label">Structured Chapters</div>
+          </div>
+          <div class="col-6 col-md-3 stat-item">
+            <div class="stat-num counter" data-target="80">80</div>
+            <div class="stat-label">Verified Formulas &amp; Rules</div>
+          </div>
+          <div class="col-6 col-md-3 stat-item">
+            <div class="stat-num counter" data-target="60">60</div>
+            <div class="stat-label">FPS Smooth Animations</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Wave Separator + Footer -->
+  <svg class="wave-sep" viewBox="0 0 1440 64" fill="none" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="none">
+    <path d="M0 32C320 74 640 -10 960 32C1200 62 1340 48 1440 32V64H0V32Z" fill="#0B1220" />
+  </svg>
+
+  <footer class="footer-hw">
+    <div class="container position-relative">
+      <div class="row g-4">
+        <div class="col-lg-4">
+          <a class="hw-logo text-white mb-2" href="index.html">
+            <span class="hw-logo-mark"><i class="bi bi-mortarboard-fill"></i></span>
+            <span>Guiding Soul's<span class="dot">.</span></span>
+          </a>
+          <p class="small text-secondary mb-0">
+            An organized academic study hub featuring structured notes, verified equations, and 60fps visual diagrams across Physics, Chemistry, Mathematics, and English.
+          </p>
+        </div>
+
+        <div class="col-6 col-lg-4">
+          <h6>Subjects</h6>
+          <ul>
+            <li><a href="physics.html">Physics Notes</a></li>
+            <li><a href="chemistry.html">Chemistry Notes</a></li>
+            <li><a href="mathematics.html">Mathematics Notes</a></li>
+            <li><a href="english.html">English Notes</a></li>
+          </ul>
+        </div>
+
+        <div class="col-6 col-lg-4">
+          <h6>Quick Jump</h6>
+          <ul>
+            <li><a href="chemistry.html#chem-4">Electronic Configuration ($s,p,d,f$)</a></li>
+            <li><a href="chemistry.html#chem-6">Ionic &amp; Covalent Bonding</a></li>
+            <li><a href="chemistry.html#chem-10">28 Chemical Formulas Table</a></li>
+            <li><a href="physics.html#topic-1">Vector &amp; Mechanics Notes</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-divider d-flex flex-column flex-sm-row justify-content-between align-items-center gap-2 text-center">
+        <div>&copy; 2026 Guiding Soul's. All rights reserved.</div>
+        <div>Structured Academic Study Hub</div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scroll Ring -->
+  <div id="scrollTop" role="button" tabindex="0" aria-label="Scroll to top">
+    <svg viewBox="0 0 50 50">
+      <circle cx="25" cy="25" r="22"></circle>
+      <circle class="progress" cx="25" cy="25" r="22"></circle>
+    </svg>
+    <i class="bi bi-arrow-up"></i>
+  </div>
+
+  <!-- Install App Modal -->
+  <div class="modal fade" id="appModal" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content rounded-4 p-2 shadow">
+        <div class="modal-header border-0">
+          <h5 class="modal-title fw-bold">Install Guiding Soul's</h5>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div class="modal-body pt-0">
+          <p class="small text-muted mb-3">
+            Install <strong>Guiding Soul's</strong> on your phone or desktop for instant full-screen access and offline study support.
+          </p>
+          <button type="button" class="btn-hw-primary w-100" id="triggerInstallBtn">Install Now</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" defer></script>
+  <script src="js/script.js" defer></script>
+</body>
+</html>
